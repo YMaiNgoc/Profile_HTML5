@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>My Profile</title>
+  </head>
+  <body>
+    <button id="menuToggle" aria-label="Toggle navigation">
+      <i class="fa fa-bars"></i>
+    </button>
+
+    <aside>
+      <div class="logo">
+        <img src="./assets/images/Y_Mai_Ngọc_CoreBridge.jpg" alt="avatar" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <main>
+      <section id="home" class="hero">
+        <div class="main-logo">
+          <img src="assets/images/logo-s.png" alt="Company Logo" />
+        </div>
+        <header>
+          <h1 class="mb-0">Y MAI <span class="text-primary">NGỌC</span></h1>
+          <h2>Front end Developer</h2>
+        </header>
+        <p>
+          I am a final-year Software Engineering student at Passerelles
+          Numeriques Vietnam. I am interested in becoming a Frontend Developer
+          and have experience building web applications using React.js, HTML,
+          CSS, and JavaScript. In these projects, I have built dashboards,
+          integrated APIs with the Laravel backend, and developed
+          functionalities such as CRUD, filters, and search.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/y-mai-ngoc3101"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://github.com/YMaiNgoc"
+            ><i class="fab fa-github"></i
+          ></a>
+        </div>
+      </section>
+      <section id="about">
+        <div class="about-container">
+          <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+              I am a final-year IT student and an aspiring Front-end Developer
+              passionate about creating user-friendly applications. I specialize
+              in building seamless interfaces using React Native, Tailwind
+              CSS, and modern web technologies. I enjoy solving complex
+              problems and collaborating with teams to deliver high-quality
+              products like my FoodLinkMobile project.
+            </p>
+          </div>
+
+          <div class="about-motto">
+            <div class="motto-item">
+              <i class="fas fa-quote-left"></i>
+              <blockquote>
+                <span class="motto-label">Life Motto:</span>
+                "Design is not just what it looks like, it's how it works."
+              </blockquote>
+            </div>
+            <div class="motto-item">
+              <i class="fas fa-graduation-cap"></i>
+              <blockquote>
+                <span class="motto-label">Learning Motto:</span>
+                "Stay hungry, stay foolish. Coding is a lifelong journey of
+                curiosity."
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ======== EXPERIENCE ===== -->
+      <section id="experience">
+        <h2>EXPERIENCE</h2>
+        <div class="exp-container">
+          <div class="exp-card">
+            <div class="exp-header">
+              <i class="fa fa-globe"></i>
+              <span class="exp-title">Intern Web Developer</span>
+            </div>
+            <p class="exp-description">
+              Led a team of developers to create a responsive e-commerce website
+              using React.js and integrated it with a Laravel backend.
+            </p>
+            <p class="timeframe">Jan 2022 - Present</p>
+          </div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <i class="fa fa-laptop-code"></i>
+              <span class="exp-title">Web Developer</span>
+            </div>
+            <p class="exp-description">
+              Developed and maintained web applications using React.js and
+              JavaScript.
+            </p>
+            <p class="timeframe">Jun 2020 - Dec 2021</p>
+          </div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <i class="fa fa-palette"></i>
+              <span class="exp-title">Junior Web Designer</span>
+            </div>
+            <p class="exp-description">
+              Created wireframes and mockups for web applications using tools
+              like Figma and Adobe XD.
+            </p>
+            <p class="timeframe">Jan 2019 - May 2020</p>
+          </div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <i class="fa fa-image"></i>
+              <span class="exp-title">Web Design Intern</span>
+            </div>
+            <p class="exp-description">
+              Assisted in the design and development of web applications using
+              modern design principles and tools.
+            </p>
+            <p class="timeframe">Jun 2018 - Dec 2018</p>
+          </div>
+        </div>
+      </section>
+      <!-- //////////Coding Skills////////// -->
+      <section id="skills">
+        <h2>CODING SKILLS</h2>
+        <div class="skills-container">
+          <div class="skill-card">
+            <i class="fab fa-js-square"></i>
+            <p>85%</p>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-react"></i>
+            <p>80%</p>
+            <span>React.js</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-html5"></i>
+            <p>90%</p>
+            <span>HTML</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <p>85%</p>
+            <span>CSS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT SECTION ===== -->
+      <section id="contact">
+        <h2>CONTACT US</h2>
+        <form id="contactForm" class="contact-form" novalidate>
+          <input name="name" type="text" placeholder="Your Name" required />
+          <input name="email" type="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit">Send Message</button>
+          <p id="contactMessage" class="form-message" role="status"></p>
+        </form>
+      </section>
+
+      <!-- ===== FOOTER ===== -->
+      <footer>
+        <div class="footer-content">
+          <div class="footer-info">
+            <h3>Our Contact</h3>
+            <p>Email: example@email.com</p>
+            <p>Phone: +1 (123) 456-7890</p>
+            <p>Address: 74 Mai Hắc Đế, Sơn Trà, Đà Nẵng 550000, Vietnam</p>
+          </div>
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.2237698351655!2d108.2212375749549!3d16.066062484612956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3142198cef37a927%3A0xeecd1a5b9c4b8b82!2sSon%20Tra%20Night%20Market!5e1!3m2!1sen!2s!4v1775551080811!5m2!1sen!2s"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+
+        <p class="footer-copy">© 2026 Your Name. All rights reserved.</p>
+      </footer>
+    </main>
+
+    <button id="backToTop" aria-label="Back to top">
+      <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
